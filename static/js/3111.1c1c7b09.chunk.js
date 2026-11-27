@@ -1,0 +1,2 @@
+/*! For license information please see 3111.1c1c7b09.chunk.js.LICENSE.txt */
+"use strict";(globalThis.webpackChunkmy_react_app=globalThis.webpackChunkmy_react_app||[]).push([[3111],{27255(a,h,p){p.d(h,{A:()=>e});const e=(0,p(36230).A)("download",[["path",{d:"M12 15V3",key:"m9g1x1"}],["path",{d:"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4",key:"ih7n3h"}],["path",{d:"m7 10 5 5 5-5",key:"brsn70"}]])}}]);
